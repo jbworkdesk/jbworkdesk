@@ -41,6 +41,7 @@ export default defineSageConfig({
     // Sample links: point these at your own profiles.
     { name: "github", url: "https://github.com" },
     { name: "x", url: "https://x.com" },
+    { name: "Linkedin", url: "https://www.linkedin.com/in/jeremiahbyrnes/" },
   ],
   // shareLinks: defaults to X, LinkedIn, Bluesky, Reddit, Hacker News and email.
 });
