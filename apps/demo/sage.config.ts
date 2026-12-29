@@ -3,7 +3,7 @@ import { defineSageConfig } from "astro-sage";
 export default defineSageConfig({
   site: {
     url: "https://astro-sage.chintak.sh/",
-    title: "AstroSage",
+    title: "jbworkdesk",
     description:
       "A readability-first Astro blog theme: serif type, warm paper, and a pinned table of contents.",
     author: "Ada Lovelace",
