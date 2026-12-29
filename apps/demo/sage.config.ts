@@ -14,7 +14,7 @@ export default defineSageConfig({
     dir: "ltr",
   },
   home: {
-    title: "AstroSage",
+    title: "jbworkdesk",
     intro:
       "A quiet, warm theme for long-form technical writing. Serif type set for reading, math and code that look like they belong, and a table of contents that keeps its place.",
   },
