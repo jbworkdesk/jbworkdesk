@@ -16,7 +16,7 @@ export default defineSageConfig({
   home: {
     title: "jbworkdesk",
     intro:
-      "A quiet, warm theme for long-form technical writing. Serif type set for reading, math and code that look like they belong, and a table of contents that keeps its place.",
+      "A showcase of technology experiments and reflections.",
   },
   // GitHub-backed comments; works on any static host. Needs the utterances
   // app installed on the repo: https://github.com/apps/utterances
